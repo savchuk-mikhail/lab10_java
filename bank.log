@@ -1,0 +1,16 @@
+груд. 11, 2026 3:19:35 ПП BankMenu main
+INFO: Program started
+груд. 11, 2026 3:19:37 ПП BankMenu menu
+INFO: DEMO INFO: file only
+груд. 11, 2026 3:19:37 ПП BankMenu menu
+WARNING: DEMO WARNING: console and file
+груд. 11, 2026 3:19:37 ПП BankMenu menu
+SEVERE: DEMO SEVERE: console and file (test message)
+груд. 11, 2026 3:23:16 ПП BankMenu menu
+INFO: Language changed: en
+груд. 11, 2026 3:23:46 ПП BankMenu runBank
+INFO: Bank test started
+груд. 11, 2026 3:23:46 ПП BankMenu runBank
+INFO: Bank test finished: before=538832, after=538832, successful=4728, rejected=272
+груд. 11, 2026 3:23:50 ПП BankMenu menu
+INFO: Program finished
